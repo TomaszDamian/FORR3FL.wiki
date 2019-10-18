@@ -1,1 +1,1 @@
-[https://www.google.com](clockify 01 10 2019 - 18 10 2019)
+[clockify 01.10.2019 - 18.10.2019](https://github.com/TomaszDamian/FORR3FL/blob/master/Clockify_Detailed_Report_10_01_2019-10_20_2019%20(1).pdf)
